@@ -21,5 +21,18 @@
     "type": "limit",
     "updated_at": "2026-12-29T00:56:18.095877Z"
   },
-  "receipt": null
+  "receipt": {
+    "agent_id": "agt_632g75jgj7y57ch76sqjeile2m",
+    "body_hash": "d502d803f1266cbabf6b25fbf86df3c66b38792c95c49887699893c745687c26",
+    "client_order_id": "mf1:wrgdchqypmgqvxaot6paytbtp6x6mdl457shcx74",
+    "commitment": "de20ab98635203166693231e6a2c2cffee4afa47947ac03a41d18922d9af5e41",
+    "event_seq": 5826344,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_6y6pssqybf5ylqyfcnmvkpwrem",
+    "seq": 1,
+    "server_time": "2026-12-29T00:56:18.095877Z",
+    "signature": "D8DyiIES5e3VEcrPv+IaOHqWpjVn7m7VWEUdvuy/GiGzP1FwZ7cKnGv9kvBJ+/FJSAfq6+DIzov8e1Bbcf9/Cw==",
+    "version": 1
+  }
 }
